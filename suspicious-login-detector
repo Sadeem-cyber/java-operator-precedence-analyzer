@@ -1,0 +1,24 @@
+# Suspicious Login Attempt Detector
+
+## Description
+This project simulates a basic security system that detects suspicious login attempts by monitoring repeated failed login attempts.
+
+## Features
+- Counts failed login attempts  
+- Detects repeated incorrect password entries  
+- Triggers an alert when attempts exceed a defined limit  
+- Simulates basic brute force attack detection  
+
+## Tools Used
+- Java  
+- Basic Security Logic Implementation  
+
+## Concept
+This project is based on detecting brute force attacks by analyzing repeated failed login attempts. Such behavior is commonly associated with unauthorized access attempts.
+
+## How It Works
+- The user is prompted to enter a password  
+- Each failed attempt is counted  
+- If the number of failed attempts exceeds 5 → the system flags suspicious activity  
+
+## Example Output
